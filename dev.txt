@@ -1,2 +1,3 @@
 123456Master new line
 Devnewline
+Master conflict
