@@ -2,8 +2,12 @@
 Devnewline
 Master conflict
 new line
+
 hello World 11
 Hello World
 \ПрактикаGthtdshrf
 =======
 svsfdgfdg
+=======
+hello World
+
