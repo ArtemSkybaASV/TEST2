@@ -2,5 +2,6 @@
 Devnewline
 Master conflict
 new line
-hello World
+hello World 11
 Hello World
+\Практика
